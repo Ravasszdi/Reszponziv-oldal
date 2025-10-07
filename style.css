@@ -4,7 +4,7 @@
 
 body{
     margin: 0;
-    background-color: black;   
+    background-color: gainsboro;   
 }
 
 img{
@@ -25,8 +25,10 @@ h1{
     border: 1px solid black;
     padding-top: 10px;
     padding-bottom: 10px;
-    padding: auto;
-    margin: auto;
+}
+
+a{
+    display: block;
 }
 
 #main_div{
@@ -41,5 +43,26 @@ h1{
 }
 
 #menu{
+    background-color: dimgray;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 70fr 20fr 10fr;
+}
+
+#kezdo{
+    background-color: red;
+    width: fit-content;
+    padding: 1px;
+}
+
+#egyik{
+    width: fit-content;
+    padding: 1px;
+    background-color: dimgray;
+}
+
+#masik{
+    width: fit-content;
+    padding: 1px;
     background-color: dimgray;
 }
