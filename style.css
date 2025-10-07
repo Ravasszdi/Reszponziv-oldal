@@ -1,0 +1,14 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-color: black;   
+}
+
+div{
+    background-color: white;
+    margin: 10px;
+    border: 1px solid black;
+}
