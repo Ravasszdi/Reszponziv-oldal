@@ -7,8 +7,39 @@ body{
     background-color: black;   
 }
 
+img{
+    width: 100%;
+    border: 1px solid black;
+    padding: 2px;
+    margin: 5px;
+}
+
 div{
     background-color: white;
     margin: 10px;
     border: 1px solid black;
+    padding: 10px;
+}
+
+h1{
+    border: 1px solid black;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding: auto;
+    margin: auto;
+}
+
+#main_div{
+    width: 80%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#kepek_grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+#menu{
+    background-color: dimgray;
 }
